@@ -1,0 +1,25 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.DS_Store
+app/build/
+keystore/
+*.jks
+*.apk
+!docs/*.apk
+
+# Local testing and private material
+*.keystore
+*.pdf
+*.yaml
+*.yml
+*.docx
+*.csv
+.env*
+docs/preview/
+docs/*.apk
+docs/*.sha256
+/docs/kintv lite v*/

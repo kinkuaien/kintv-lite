@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#07090E</color>
+    <color name="card">#2EFFFFFF</color>
+    <color name="card_focus">#FFFFFFFF</color>
+    <color name="text">#F7F8FA</color>
+    <color name="text_dim">#C9CED6</color>
+    <color name="text_on_focus">#07090E</color>
+</resources>

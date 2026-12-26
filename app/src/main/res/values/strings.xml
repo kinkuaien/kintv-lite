@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">kintv lite</string>
+    <string name="home_title">kintv lite</string>
+    <string name="row_favorites">常用应用</string>
+    <string name="row_tools">功能</string>
+    <string name="empty_favorites">还没有常用应用</string>
+    <string name="card_all_apps">全部应用</string>
+    <string name="card_inputs">信号源</string>
+    <string name="card_store">当贝市场</string>
+    <string name="card_system_settings">系统设置</string>
+    <string name="card_desktop_settings">桌面设置</string>
+    <string name="inputs_hint">请按遥控器上的输入选择键切换信号源。预览版暂不直接打开信号源。</string>
+    <string name="store_help">手机扫码进入当贝官网，下载极速版 APK。\n用 U 盘在电视上安装，再打开此入口。</string>
+    <string name="settings_title">桌面设置</string>
+    <string name="settings_large_text">大字模式</string>
+    <string name="settings_low_resource">省资源模式</string>
+    <string name="settings_simple">简洁模式</string>
+    <string name="settings_manage">管理常用应用</string>
+    <string name="settings_reset">恢复安全布局</string>
+    <string name="manage_title">管理常用应用</string>
+    <string name="manage_hint">按确认向右移一位，长按移除。选择保存生效，返回取消。</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="retry">重试</string>
+    <string name="details">详情</string>
+    <string name="launch_failed">无法打开</string>
+    <string name="section_tv">电视应用</string>
+    <string name="section_other">其他应用</string>
+    <string name="simple_locked">简洁模式已锁定顺序。可在桌面设置里关闭简洁模式后再调整。</string>
+    <string name="preview_note">可在桌面设置中申请成为默认桌面。</string>
+    <string name="add_favorite">设为常用</string>
+    <string name="remove_favorite">移出常用</string>
+    <string name="move_left">左移</string>
+    <string name="move_right">右移</string>
+    <string name="not_installed">暂不可用</string>
+    <string name="bridge_description">兼容模式检测原生桌面窗口。开启直达后可接收按键，只处理主页键，不保存按键。长按返回键 3 秒可退出。</string>
+</resources>
