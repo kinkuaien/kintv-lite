@@ -6,6 +6,16 @@
 
 **[下载 v0.5.4 预览版 APK](https://github.com/kinkuaien/kintv-lite/releases/tag/v0.5.4)** · [更新记录](CHANGELOG.md) · [测试与设置](docs/M1-预览版说明.md) · [第三方声明](THIRD_PARTY.md)
 
+## 实机截图
+
+以下画面来自运行 kintv lite v0.5.4 的索尼 BRAVIA 电视。点击图片可查看原图。
+
+| 主页 · 最近使用的应用 | 应用列表 · 展开网格 |
+| :---: | :---: |
+| [![主页与最近使用的应用](docs/screenshots/home.png)](docs/screenshots/home.png) | [![应用列表与全部应用入口](docs/screenshots/apps.png)](docs/screenshots/apps.png) |
+| **信号源 · HDMI 与视频输入** | **设置 · 壁纸、遥控器与插件** |
+| [![信号源选择面板](docs/screenshots/inputs.png)](docs/screenshots/inputs.png) | [![桌面设置侧栏](docs/screenshots/settings.png)](docs/screenshots/settings.png) |
+
 ## 用遥控器操作
 
 | 在哪里 | 按键 | 效果 |
